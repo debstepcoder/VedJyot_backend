@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langchain-community
+openai
+python-dotenv
+requests
+geopy
+timezonefinder
+pytz
+fastapi
+uvicorn[standard]
