@@ -9,3 +9,5 @@ timezonefinder
 pytz
 fastapi
 uvicorn[standard]
+pandas
+numpy
